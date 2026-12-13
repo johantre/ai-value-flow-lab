@@ -93,33 +93,28 @@
   // reading, independent of the Properties panel's collapsed state.
   // Books without such a leading image are left untouched.
   function relocateCover() {
-    console.log('[cover-debug] relocateCover called, readyState=', document.readyState, 'slug=', document.body.dataset.slug);
-    if (!document.body.dataset.slug || document.body.dataset.slug.indexOf('books/') !== 0) { console.log('[cover-debug] bail: not a book page'); return; }
+    if (!document.body.dataset.slug || document.body.dataset.slug.indexOf('books/') !== 0) return;
 
     var rightSidebar = document.querySelector('.sidebar.right');
     var mdView = document.querySelector('.markdown-preview-view');
     var firstBlock = mdView && mdView.firstElementChild;
-    console.log('[cover-debug] rightSidebar=', !!rightSidebar, 'mdView=', !!mdView, 'firstBlock=', firstBlock && firstBlock.outerHTML.slice(0,150));
-    if (!rightSidebar || !firstBlock) { console.log('[cover-debug] bail: missing rightSidebar or firstBlock'); return; }
+    if (!rightSidebar || !firstBlock) return;
 
     // Quartz wraps each top-level markdown block in a div (e.g. class "el-p"
     // for a paragraph) — unwrap one level to find the actual <p>, if present.
     var firstP = firstBlock.tagName === 'P' ? firstBlock : firstBlock.querySelector(':scope > p');
-    console.log('[cover-debug] firstP=', !!firstP, 'childrenLen=', firstP && firstP.children.length);
-    if (!firstP || firstP.children.length !== 1) { console.log('[cover-debug] bail: no matching firstP'); return; }
+    if (!firstP || firstP.children.length !== 1) return;
 
     // The cover image is itself wrapped in a <span class="internal-embed ...">
     // (Quartz's embed syntax) — unwrap that too to reach the actual <img>.
     var child = firstP.firstElementChild;
     var img = child.tagName === 'IMG' ? child
       : child.tagName === 'SPAN' ? child.querySelector(':scope > img') : null;
-    console.log('[cover-debug] childTag=', child.tagName, 'img=', !!img);
-    if (!img) { console.log('[cover-debug] bail: no img found'); return; }
+    if (!img) return;
 
     img.classList.add('book-cover');
     rightSidebar.insertBefore(img, rightSidebar.firstChild);
     firstBlock.remove();
-    console.log('[cover-debug] SUCCESS: relocated', img.src);
   }
 
   var LEFT_KEY = 'sidebar-left-width';
@@ -186,7 +181,6 @@
   }
 
   function init() {
-    console.log('[cover-debug] init called, readyState=', document.readyState, 'innerWidth=', window.innerWidth);
     if (window.innerWidth < 1200) return;
 
     leftWidth = getSaved(LEFT_KEY, LEFT_DEFAULT, LEFT_MIN, LEFT_MAX);
@@ -219,10 +213,14 @@
     }
 
     relocateFooter();
-    relocateCover();
+
+    // Quartz's own 'nav' handling replaces page content asynchronously (a
+    // promise-driven fetch+render), which can race our synchronous call here
+    // and silently undo it. A macrotask delay guarantees we run after any
+    // such pending microtask-driven replacement has settled.
+    setTimeout(relocateCover, 0);
   }
 
-  document.addEventListener('DOMContentLoaded', function () { console.log('[cover-debug] DOMContentLoaded fired'); init(); });
-  document.addEventListener('nav', function () { console.log('[cover-debug] nav event fired'); init(); });
-  console.log('[cover-debug] script top-level executed, readyState=', document.readyState);
+  document.addEventListener('DOMContentLoaded', init);
+  document.addEventListener('nav', init);
 })();
