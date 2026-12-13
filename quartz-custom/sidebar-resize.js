@@ -96,14 +96,25 @@
     if (!document.body.dataset.slug || document.body.dataset.slug.indexOf('books/') !== 0) return;
 
     var rightSidebar = document.querySelector('.sidebar.right');
-    var firstP = document.querySelector('.markdown-preview-view > p:first-child');
-    var img = firstP && firstP.children.length === 1 && firstP.firstElementChild.tagName === 'IMG'
-      ? firstP.firstElementChild : null;
-    if (!rightSidebar || !img) return;
+    var mdView = document.querySelector('.markdown-preview-view');
+    var firstBlock = mdView && mdView.firstElementChild;
+    if (!rightSidebar || !firstBlock) return;
+
+    // Quartz wraps each top-level markdown block in a div (e.g. class "el-p"
+    // for a paragraph) — unwrap one level to find the actual <p>, if present.
+    var firstP = firstBlock.tagName === 'P' ? firstBlock : firstBlock.querySelector(':scope > p');
+    if (!firstP || firstP.children.length !== 1) return;
+
+    // The cover image is itself wrapped in a <span class="internal-embed ...">
+    // (Quartz's embed syntax) — unwrap that too to reach the actual <img>.
+    var child = firstP.firstElementChild;
+    var img = child.tagName === 'IMG' ? child
+      : child.tagName === 'SPAN' ? child.querySelector(':scope > img') : null;
+    if (!img) return;
 
     img.classList.add('book-cover');
     rightSidebar.insertBefore(img, rightSidebar.firstChild);
-    firstP.remove();
+    firstBlock.remove();
   }
 
   var LEFT_KEY = 'sidebar-left-width';

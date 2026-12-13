@@ -12,7 +12,7 @@ source: https://us.macmillan.com/books/9780374289980/thetyrannyofmerit
 
 > [!note]- Bronnen
 > - Sandel, M. J. (2020). *The Tyranny of Merit: What's Become of the Common Good?* Farrar, Straus and Giroux. [Uitgeverspagina](https://us.macmillan.com/books/9780374289980/thetyrannyofmerit)
-> - [YouTube-video](https://www.youtube.com/watch?v=jNTWJsg03MQ) (Sandel zelf over het boek) — door Johan gedeeld als transcript: [lokale kopie](sandel-the-tyranny-of-merit/transcript.txt)
+> - [YouTube-video](https://www.youtube.com/watch?v=jNTWJsg03MQ) (Sandel zelf over het boek) — transcript: [lokale kopie](sandel-the-tyranny-of-merit/transcript.txt)
 > - Achtergrond: Michael Young (1958), *The Rise of the Meritocracy* — de oorspronkelijke (satirische) bron van de term "meritocratie". [Wikipedia](https://en.wikipedia.org/wiki/The_Rise_of_the_Meritocracy)
 > - Secundair geraadpleegd: [Harvard Magazine review](https://harvardmagazine.com/2020/08/montage-michael-sandel-against-meritocracy), [Chicago Booth Review — interview met Sandel](https://www.chicagobooth.edu/review/2021/august/capitalisn-t-cost-meritocracy)
 
