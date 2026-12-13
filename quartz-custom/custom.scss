@@ -39,8 +39,20 @@
 // is height:auto so the tree never needs to scroll internally — but each of those
 // overflow-y values forms a scroll-chain boundary that swallows wheel events meant
 // for the page. All three must be cleared for page scroll to pass through.
+//
+// max-height:none on .nav-files-container: Quartz's base.scss caps this element
+// (ul.overflow) at max-height:100% of its own box, and fades its true bottom via a
+// mask-image sized to that same box. With overflow-y forced to visible above, the
+// list's content spills past that cap instead of being clipped by it — so the box
+// itself stays short while the content grows far past it, and the bottom-fade mask,
+// sized to the (short) box, repeats down the (long) content in a tiling pattern:
+// a blank band every "box height" pixels, which moved whenever the box's own height
+// changed (sidebar resize, folder expand/collapse) but never when merely scrolling.
+// Removing the cap lets the box grow to the content's real height, so the mask
+// spans it once, fading only the genuine end of the list.
 .nav-files-container {
   overflow-y: visible !important;
+  max-height: none !important;
 }
 
 .explorer-content {
