@@ -10,9 +10,15 @@ source: https://us.macmillan.com/books/9780374289980/thetyrannyofmerit
 
 ![cover](./sandel-the-tyranny-of-merit/cover.jpg)
 
+> [!note]- Bronnen
+> - Sandel, M. J. (2020). *The Tyranny of Merit: What's Become of the Common Good?* Farrar, Straus and Giroux. [Uitgeverspagina](https://us.macmillan.com/books/9780374289980/thetyrannyofmerit)
+> - [YouTube-video](https://www.youtube.com/watch?v=jNTWJsg03MQ) (Sandel zelf over het boek) — door Johan gedeeld als transcript: [lokale kopie](sandel-the-tyranny-of-merit/transcript.txt)
+> - Achtergrond: Michael Young (1958), *The Rise of the Meritocracy* — de oorspronkelijke (satirische) bron van de term "meritocratie". [Wikipedia](https://en.wikipedia.org/wiki/The_Rise_of_the_Meritocracy)
+> - Secundair geraadpleegd: [Harvard Magazine review](https://harvardmagazine.com/2020/08/montage-michael-sandel-against-meritocracy), [Chicago Booth Review — interview met Sandel](https://www.chicagobooth.edu/review/2021/august/capitalisn-t-cost-meritocracy)
+
 ## Core idea
 
-Zelfs een *perfect eerlijke* meritocratie — waar talent en inzet daadwerkelijk bepalen wie slaagt, zonder bias of ongelijke kansen — is schadelijk voor een samenleving (of organisatie). Niet omdat de meting faalt, maar omdat het geloof in verdiende verdienste ("deservingness") winnaars hubris geeft — het gevoel dat succes volledig hun eigen verdienste is — en verliezers het gevoel oplegt dat ze ook hun falen verdienen. Dat corrodeert het gevoel van een gedeeld lot, het "common good", en voedt precies het politieke ressentiment dat populistische bewegingen hebben weten aan te boren.
+Zelfs een *perfect eerlijke* meritocratie — waar talent en inzet daadwerkelijk bepalen wie slaagt, zonder bias of ongelijke kansen — is schadelijk voor een samenleving (of organisatie). Niet omdat de meting faalt, maar omdat het geloof in verdiende verdienste ("deservingness") winnaars overmoed geeft — het gevoel dat succes volledig hun eigen verdienste is — en verliezers het gevoel oplegt dat ze ook hun falen verdienen. Dat corrodeert het gevoel van een gedeeld lot, het "common good", en voedt precies het politieke ressentiment dat populistische bewegingen hebben weten aan te boren.
 
 ## Key concepts
 
@@ -26,7 +32,7 @@ Sandels argument is expliciet *geen* pleidooi tegen gelijke kansen of tegen het 
 
 ### Connection to our work
 
-Dit boek voegt een tweede, onafhankelijke argumentatielaag toe aan wat [Punished by Rewards](kohn-punished-by-rewards.md) al aantoonde. Kohn's kritiek is een **efficacy-argument**: prestatiebeloning werkt niet, zelfs niet voor haar eigen doel (motivatie, kwaliteit, samenwerking). Sandels kritiek is een **legitimiteitsargument**: zelfs een foutloos, onbevooroordeeld meritocratisch systeem — perfecte meting, écht gelijke kansen — blijft schadelijk, omdat het geloof in verdiende verdienste zelf hubris bij winnaars en vernedering bij verliezers produceert.
+Dit boek voegt een tweede, onafhankelijke argumentatielaag toe aan wat [Punished by Rewards](kohn-punished-by-rewards.md) al aantoonde. Kohn's kritiek is een **efficacy-argument**: prestatiebeloning werkt niet, zelfs niet voor haar eigen doel (motivatie, kwaliteit, samenwerking). Sandels kritiek is een **legitimiteitsargument**: zelfs een foutloos, onbevooroordeeld meritocratisch systeem — perfecte meting, écht gelijke kansen — blijft schadelijk, omdat het geloof in verdiende verdienste zelf overmoed bij winnaars en vernedering bij verliezers produceert.
 
 Dat onderscheid is belangrijk voor [Beyond the Bonus](../trust-by-design/beyond-the-bonus/beyond-the-bonus.md): het verklaart waarom "beter meten" nooit de oplossing kan zijn. Niet omdat correcte meting onmogelijk is, maar omdat de ladder zelf — los van hoe correct hij gemeten wordt — een winnaars/verliezers-moraal creëert.
 
@@ -54,11 +60,11 @@ Sandel beschrijft hoe centrumlinkse politici — Clinton, Tony Blair, Gerhard Sc
 
 Het gevolg: publiek debat over economische herverdeling verdween, vervangen door individuele-verantwoordelijkheidsretoriek. Wie geen diploma had en economisch achterbleef, kreeg impliciet te horen dat dat zijn eigen fout was — vooral schrijnend na de financiële crisis van 2008, toen diezelfde politici banken redden maar weinig deden voor gewone huiseigenaars. Dat ressentiment — tegen een gediplomeerde elite die neerkijkt op wie geen diploma heeft, niet tegen rijkdom als zodanig — is volgens Sandel de kern van wat populistische bewegingen (incl. Trumps electoraat) hebben weten aan te boren.
 
-### Verdiend of toeval? Hubris en vernedering
+### Verdiend of toeval? Overmoed en vernedering
 
 Sandels centrale filosofische claim: *"a perfect meritocracy banishes all sense of gift or grace"* ([Harvard Magazine review](https://harvardmagazine.com/2020/08/montage-michael-sandel-against-meritocracy)) — een volmaakte meritocratie laat geen ruimte over voor geluk, toeval, afkomst of de bijdrage van anderen aan iemands succes. Winnaars vergeten hoeveel ze aan omstandigheden te danken hebben en gaan geloven dat ze alles zelf hebben verdiend. Dat voedt een onderhuids dedain voor wie niet won — treffend samengevat in de vraag die Sandel citeert: *"If you went to Harvard, why are you at McDonald's?"* (dezelfde recensie).
 
-Dit mechanisme werkt onafhankelijk van hoe correct de meritocratie functioneert. Zelfs zonder enige bias in de meting, produceert het *geloof* in verdiende verdienste hubris bij de winnaars en vernedering bij de verliezers — en dat vernietigt het wederzijdse respect waarop democratisch (en organisatorisch) samenleven steunt.
+Dit mechanisme werkt onafhankelijk van hoe correct de meritocratie functioneert. Zelfs zonder enige bias in de meting, produceert het *geloof* in verdiende verdienste overmoed bij de winnaars en vernedering bij de verliezers — en dat vernietigt het wederzijdse respect waarop democratisch (en organisatorisch) samenleven steunt.
 
 ### Wat is het alternatief?
 
