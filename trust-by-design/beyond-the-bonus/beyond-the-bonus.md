@@ -10,9 +10,10 @@ tags: [remuneration, verloning, bonus, transparantie, peer-evaluatie, eigenaarsc
 ---
 
 > [!note]- Bronnen
-> Synthese op basis van 9 organisatiecases en 4 boeken uit de kennisbank:
+> Synthese op basis van 9 organisatiecases en 5 boeken uit de kennisbank:
 > - [Beyond the Review — cases](../beyond-the-review/beyond-the-review.md) — Buffer, Handelsbanken, Mondragon, FAVI, Semco, AES, Happy Melly, W.L. Gore, Netflix
 > - [Punished by Rewards](kohn-punished-by-rewards.md) — Kohn (1993)
+> - [The Tyranny of Merit](sandel-the-tyranny-of-merit.md) — Sandel (2020)
 > - [Joy at Work](bakke-joy-at-work.md) — Bakke (2005)
 > - [Powerful](mccord-powerful-building-a-culture-of-freedom-and-responsibility.md) — McCord (2018)
 > - [Managing for Happiness](appelo-managing-for-happiness-games-tools-practices-to-motivate-any.md) — Appelo (2016)
@@ -57,6 +58,7 @@ Klassieke beloningssystemen bouwen op drie aannames: individuele prestaties zijn
 | Boek | Wat het toevoegt |
 |---|---|
 | [Punished by Rewards](kohn-punished-by-rewards.md) — Kohn (1993) | Wetenschappelijke onderbouwing: externe beloningen ondermijnen intrinsieke motivatie structureel |
+| [The Tyranny of Merit](sandel-the-tyranny-of-merit.md) — Sandel (2020) | Onafhankelijke legitimiteitslaag: zelfs een foutloos, onbevooroordeeld systeem blijft schadelijk, want de meritocratische ladder zelf creëert winnaars/verliezers-moraal |
 | [Joy at Work](bakke-joy-at-work.md) — Bakke (2005) | AES-model in de praktijk: iedereen een "business person", compensatie als gedeelde verantwoordelijkheid |
 | [Powerful](mccord-powerful-building-a-culture-of-freedom-and-responsibility.md) — McCord (2018) | Netflix: geen bonussysteem, radicale marktloon-transparantie, beloning losgekoppeld van feedback |
 | [Managing for Happiness](appelo-managing-for-happiness-games-tools-practices-to-motivate-any.md) — Appelo (2016) | Merit Money en Kudo Cards als concrete tools voor peer-gedreven erkenning |
@@ -70,6 +72,12 @@ Decennia onderzoek — samengevat door Kohn (1993) — tonen aan dat externe bel
 De praktijkcases bevestigen het: FAVI schafte het bonussysteem af omdat het gebaseerd was op "de bui van de chef". Handelsbanken keert al vijftig jaar geen individuele bonussen uit — bewust, in een sector waar dat de norm is. Netflix verving bonussen door een structureel hoger basisloon.
 
 Geen van deze organisaties rapporteert motivatieproblemen. Integendeel.
+
+Sandel (2020) voegt een onafhankelijke, tweede laag toe: zelfs een foutloos, onbevooroordeeld systeem blijft schadelijk, want de meritocratische ladder zelf — los van hoe eerlijk hij beoordeeld wordt — creëert een winnaars/verliezers-moraal:
+
+> *"Meritocratie schrijft succes én falen voor 100% toe aan het individu — en laat dus 0% over om succes gemeenschappelijk te noemen: geen dankbaarheid te geven bij winst, niets samen te dragen bij verlies."*
+
+Zie [[meritocratie]] en [The Tyranny of Merit](sandel-the-tyranny-of-merit.md) voor de volledige redenering.
 
 ---
 
