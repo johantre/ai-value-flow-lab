@@ -11,6 +11,7 @@ The shared belief that the team is safe for interpersonal risk-taking. The singl
 
 ## Books that address this concept
 
+- [Accelerate: Building and Scaling High Performing Technology Organizations](../books/forsgren-accelerate-building-and-scaling-high-performing-technology-o.md)
 - [Transparency: How Leaders Create a Culture of Candor](../books/bennis-transparency-how-leaders-create-a-culture-of-candor.md)
 - [Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration](../books/catmull-creativity-inc-overcoming-the-unseen-forces-that-stand-in-th.md)
 - [The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations](../books/kim-the-devops-handbook-how-to-create-world-class-agility-reliab.md)

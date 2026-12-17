@@ -94,7 +94,7 @@ Het is een feedbackloop, niet een talent. Hoe sneller de loop, hoe sneller het l
 
 ### Psychologische veiligheid als structurele predictor
 
-De verrassende bevinding: psychologische veiligheid (Google Project Aristotle's #1 factor) is ook in Forsgren's data een significante predictor van software delivery performance. Teams die fouten kunnen benoemen zonder angst deployen beter — niet alleen werken ze fijner.
+De verrassende bevinding: psychologische veiligheid ([Google Project Aristotle](../articles/google-project-aristotle-what-makes-a-team-effective.md)'s #1 factor) is ook in Forsgren's data een significante predictor van software delivery performance. Teams die fouten kunnen benoemen zonder angst deployen beter — niet alleen werken ze fijner.
 
 > Cultuur is niet de context van het werk. Het is een causale factor.
 
@@ -109,3 +109,5 @@ De analogie voor AI-adoptie: definieer vier equivalente metrics —
 4. Welk percentage AI-aanbevelingen leidt achteraf tot problemen?
 
 Zonder deze metrics weet je niet of je AI-leer-loop werkt. En een kapotte leer-loop is het stilste en gevaarlijkste organisatieprobleem — het produceert geen alarmen, alleen langzame degradatie.
+
+*Deze analogie was speculatie, geschreven vóór DORA zelf AI-adoptie onderzocht. Zie [[dora-ai-capabilities-model]] voor het échte onderzoek (2024-2025): een vergelijkbare conclusie, nu empirisch onderbouwd.*
