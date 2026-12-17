@@ -21,7 +21,7 @@ De set metrics die het DevOps Research and Assessment-team (Forsgren, Humble, Ki
 - **2023** — MTTR wordt herdoopt en geherdefinieerd tot **Failed Deployment Recovery Time**, om herstel na een eigen wijziging te onderscheiden van herstel na externe uitval (bv. een datacenter-storing).
 - **2024** — Volgens DORA zelf de belangrijkste structurele wijziging tot nu toe: change failure rate bleek vooral een proxy voor *rework*. DORA voegde een echte vijfde metric toe — **Deployment Rework Rate** (% van de deployments dat ongeplande herstelwerk vergt). Het model heet sindsdien "Software Delivery **Throughput and Instability**", niet langer "de 4 keys".
 
-## De metrics individueel, met de onderlinge verschillen
+## De metrics in detail
 
 ### ⏱️ Throughput — hoe snel en hoe vaak verandering de productie bereikt
 
@@ -33,7 +33,7 @@ De set metrics die het DevOps Research and Assessment-team (Forsgren, Humble, Ki
 **Failed Deployment Recovery Time** (voorheen *MTTR*, zie [[mttr]]) — hersteltijd na een storing veroorzaakt door een **eigen wijziging**. \
 ⚠️ De oude MTTR telde ook herstel na externe uitval (bv. een datacenter-storing) mee; sinds 2023 telt enkel zelf-veroorzaakte storingen, voor vergelijkbaarheid met de andere delivery-metrics.
 
-### 🔧 Instability — hoeveel van wat je uitlevert, extra werk oplevert
+### 🔧 Instability — hoeveel van wat je deployed, extra werk oplevert
 
 **Change Failure Rate** ([[change-failure-rate]]) — percentage deployments dat een storing in productie veroorzaakt die remediëring vereist (rollback, hotfix, patch). Naam ongewijzigd sinds 2014.
 
