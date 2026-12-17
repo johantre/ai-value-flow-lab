@@ -11,6 +11,11 @@ source: goodreads
 
 ![cover](./forsgren-accelerate-building-and-scaling-high-performing-technology-o/cover.jpg)
 
+> [!note]- Bronnen
+> - [Goodreads](https://www.goodreads.com/book/show/35747076-accelerate)
+> - [IT Revolution — officiële boekpagina](https://reader.itrevolution.com/library/accelerate)
+> - Vervolgonderzoek van hetzelfde DORA-team: zie [[dora-metrics]] voor hoe de metrics uit dit boek sindsdien herzien zijn.
+
 ## Core idea
 
 Research-backed evidence that software delivery performance predicts organizational performance. Four key metrics (DORA): Deployment Frequency, Lead Time for Changes, MTTR, Change Failure Rate.
