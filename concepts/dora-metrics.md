@@ -55,6 +55,19 @@ De set metrics die het DevOps Research and Assessment-team (Forsgren, Humble, Ki
 | 🔧 Instability | Change Failure Rate | % deployments met geëscaleerde storing |
 | 🔧 Instability | Deployment Rework Rate | % deployments met stil, ongepland herstelwerk |
 
+## Prestatiecategorieën: high / medium / low performers
+
+[Accelerate](../books/forsgren-accelerate-building-and-scaling-high-performing-technology-o.md) groepeerde organisaties op basis van deze metrics in prestatiecategorieën:
+
+| Metric | High performer (2018) |
+|---|---|
+| Deployment Frequency | Meerdere keren per dag |
+| Change Lead Time | Minder dan een uur |
+| Failed Deployment Recovery Time | Minder dan een uur |
+| Change Failure Rate | 0–15% |
+
+⚠️ **Dit is volatieler materiaal dan de metrics zelf**: het aantal tiers (3 → 4 met "elite" vanaf 2018 → terug 3 vanaf 2022) en de exacte bandbreedtes verschilden van rapport tot rapport, en DORA verving de tiers in 2025 volledig door "archetypes". De conclusie uit het boek zelf blijft wel overeind: **prestatie clustert — een organisatie scoort zelden hoog op de ene metric en laag op een andere** (zie [Accelerate](../books/forsgren-accelerate-building-and-scaling-high-performing-technology-o.md) voor de volledige redenering).
+
 ## Connection to our work
 
 Zie [Accelerate](../books/forsgren-accelerate-building-and-scaling-high-performing-technology-o.md) voor Forsgren, Humble & Kim's oorspronkelijke 2018-onderzoek met de originele vier metrics — die samenvatting blijft bewust een momentopname van het boek. Recentere DORA-bevindingen die niet uit het boek zelf komen (SPACE-framework, AI-impact op delivery, het DORA AI Capabilities Model) krijgen hun eigen concept-pagina's naarmate die geschreven worden, met telkens een korte pointer vanuit de boekpagina.

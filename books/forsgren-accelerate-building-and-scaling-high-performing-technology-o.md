@@ -55,6 +55,10 @@ Er is geen inherente trade-off tussen snelheid en stabiliteit. High-performing s
 
 **Kernbevinding**: deze vier metrics clusteren samen. Organisaties die goed zijn op één zijn systematisch goed op alle vier. Ze meten hetzelfde onderliggende fenomeen: de kwaliteit van de feedbackloop.
 
+Het boek groepeert organisaties op basis van deze metrics in prestatiecategorieën — **high, medium en low performers**. De conclusie is dezelfde als hierboven, nu expliciet per categorie: **een organisatie scoort zelden hoog op de ene metric en laag op een andere — prestatie clustert**, in dezelfde richting, over alle vier heen. Dat weerlegt de aanname dat snelheid en stabiliteit een trade-off zijn.
+
+*Deze namen, dit model, én de high/medium/low-indeling zelf zijn de stand van 2018. DORA heeft zowel de metrics als de prestatiecategorieën sindsdien herhaaldelijk herzien — zie [[dora-metrics]] voor beide evoluties.*
+
 ---
 
 ### Wat werkt — causale verbanden
